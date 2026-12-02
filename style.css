@@ -461,3 +461,94 @@ body.en-page {
   .en-page .hero h1 { font-size: clamp(3.5rem, 16vw, 5.2rem); }
   .en-page .hero-lede { font-size: 1.35rem; }
 }
+
+/* 線上信用卡捐款（綠界）與關於本會 */
+.donation-options { display: grid; gap: 20px; }
+.ecpay-card {
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+.ecpay-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--serif);
+  font-size: 1.45rem;
+}
+.ecpay-card .ecpay-sub {
+  margin: 0 0 22px;
+  color: var(--ink-soft);
+  font-size: .86rem;
+}
+.ecpay-row { margin-bottom: 16px; }
+.ecpay-row label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 600;
+}
+.ecpay-row select,
+.ecpay-row input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(50,40,20,.16);
+  background: var(--sand-50);
+  color: var(--ink);
+  font-size: .95rem;
+  font-family: var(--sans);
+}
+.ecpay-row select:focus,
+.ecpay-row input:focus {
+  outline: 2px solid var(--forest-700);
+  outline-offset: 1px;
+}
+.ecpay-card button.btn {
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+}
+.ecpay-note {
+  margin: 14px 0 0;
+  color: var(--ink-soft);
+  font-size: .74rem;
+  line-height: 1.6;
+}
+
+/* 捐款收據：需要收據的核取方塊 */
+.receipt-toggle-row { margin-bottom: 14px; }
+.receipt-checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 0 !important;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--sand-50);
+  border: 1px solid rgba(50,40,20,.12);
+  color: var(--ink) !important;
+  font-size: .88rem !important;
+  font-weight: 500 !important;
+  cursor: pointer;
+}
+.receipt-checkbox-label input[type="checkbox"] {
+  width: auto;
+  margin-top: 2px;
+  accent-color: var(--forest-700);
+  flex-shrink: 0;
+}
+.receipt-checkbox-label span { line-height: 1.5; }
+
+/* 捐款收據：身分證字號欄位下的提示文字 */
+.ecpay-hint {
+  margin: 6px 0 0;
+  color: var(--ink-soft);
+  font-size: .74rem;
+  line-height: 1.6;
+}
+
+/* 關於本會（Google for Nonprofits 網域驗證用區塊） */
+.about-section { background: var(--white); }
+.about-section p + p { margin-top: 4px; }
