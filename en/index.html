@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#213024" />
   <!-- Hope Anchor 2026-10 update: real project photos + Jul-Aug report data -->
-<title>Anchor of Hope｜SSCA</title>
+<title>Chinese Silk Road Cultural Exchange Association | Anchor of Hope</title>
   <meta name="description" content="Anchor of Hope walks alongside young people and families through two core initiatives: Green Olive and Anna. The July–August 2026 update includes summer camp, discipleship, family assistance, children's activities, and mothers' groups." />
-  <meta property="og:title" content="Anchor of Hope" />
+  <meta property="og:title" content="Chinese Silk Road Cultural Exchange Association | Anchor of Hope" />
   <meta property="og:description" content="Not just another program, but someone willing to stay and walk alongside." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,6 +45,7 @@
         <a href="#projects">Two Initiatives</a>
         <a href="#olive">Green Olive</a>
         <a href="#anna">Anna</a>
+        <a href="#about">About Us</a>
         <a href="../" aria-label="Traditional Chinese version">中文</a>
         <a class="nav-cta" href="#support">Walk With Us</a>
       </div>
@@ -322,7 +323,54 @@
             <p class="donation-note">When giving, you may designate your gift as “Anchor of Hope — Green Olive” or “Anchor of Hope — Anna” so it can be matched more clearly to the intended ministry need.</p>
           </div>
 
-          <div class="bank-card">
+          <div class="donation-options">
+            <div class="ecpay-card">
+              <h3>Online Credit Card Donation</h3>
+              <p class="ecpay-sub">Donate securely online via ECPay, completed instantly.</p>
+
+              <form
+                id="ecpay-donate-form"
+                action="https://script.google.com/macros/s/AKfycbzXzQNts27Rl4TPOylGTrpMyLsNsa7mcstyidnSA9S_g-VRZPPPv_tZfJAMLagwdMPa/exec"
+                method="post"
+              >
+                <div class="ecpay-row">
+                  <label for="ecpay-amount">Donation Amount (NTD)</label>
+                  <select id="ecpay-amount" name="amount" required>
+                    <option value="500">NT$ 500</option>
+                    <option value="1000">NT$ 1,000</option>
+                    <option value="3000">NT$ 3,000</option>
+                    <option value="custom">Other amount</option>
+                  </select>
+                  <input
+                    type="number"
+                    id="ecpay-amount-custom"
+                    name="amount-custom"
+                    min="1"
+                    placeholder="Enter amount"
+                    style="display:none; margin-top:0.6rem;"
+                  />
+                </div>
+
+                <div class="ecpay-row">
+                  <label for="ecpay-name">Name</label>
+                  <input type="text" id="ecpay-name" name="name" required />
+                </div>
+
+                <div class="ecpay-row">
+                  <label for="ecpay-email">Email (for receipt notification)</label>
+                  <input type="email" id="ecpay-email" name="email" required />
+                </div>
+
+                <button type="submit" class="btn btn-primary">Proceed to Payment</button>
+                <p class="ecpay-error" style="display:none; color:#a95f47; font-size:.82rem; margin:10px 0 0;"></p>
+              </form>
+
+              <p class="ecpay-note">
+                Clicking will direct you to ECPay's secure payment page; this website does not access or store your credit card information.
+              </p>
+            </div>
+
+            <div class="bank-card">
             <h3>Giving Information</h3>
             <dl>
               <div><dt>Organization</dt><dd>中華絲路文化交流協會 (SSCA)</dd></div>
@@ -332,11 +380,56 @@
               <div><dt>Post Office Tel.</dt><dd>04-2261-6535</dd></div>
             </dl>
             <div class="contact-row">
-              <a href="mailto:contact@ssca.ngo">admin@ssca.ngo</a>
+              <a href="mailto:admin@ssca.ngo">admin@ssca.ngo</a>
               <a href="tel:+886935199611">Project Contact: +886-935-199-611</a>
             </div>
           </div>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container" style="max-width:760px;">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ABOUT US</p>
+          <h2 style="font-size:clamp(1.8rem, 3.6vw, 2.6rem);">About Us</h2>
+        </div>
+        <p style="color:var(--ink-soft); font-size:1.02rem;">
+          Chinese Silk Road Cultural Exchange Association is a legally registered nonprofit association in Taiwan, whose mission is to
+          promote cultural and educational exchange between Taiwan, the countries along the Silk Road, and the world. Through the
+          "Green Olive" youth companionship project and the "Anna" single-parent family care project, the association walks long-term
+          with young people and single-parent families living in the shadow of war — through financial support, in-depth home visits,
+          life-growth fellowship, and persistent prayer — so that hope enters real, lived circumstances.
+        </p>
+        <dl style="margin:28px 0 0; display:grid; gap:12px;">
+          <div style="display:grid; grid-template-columns:180px 1fr; gap:14px;">
+            <dt style="color:var(--ink-soft); font-size:.86rem;">Charity ID</dt>
+            <dd style="margin:0; font-weight:600;">Tai-Nei-Tuan No. 1120019891 (Ministry of the Interior, Taiwan)</dd>
+          </div>
+          <div style="display:grid; grid-template-columns:180px 1fr; gap:14px;">
+            <dt style="color:var(--ink-soft); font-size:.86rem;">Corporate Registration No.</dt>
+            <dd style="margin:0; font-weight:600;">114-Zheng-She No. 000066 (Taichung District Court Registry, Taiwan)</dd>
+          </div>
+          <div style="display:grid; grid-template-columns:180px 1fr; gap:14px;">
+            <dt style="color:var(--ink-soft); font-size:.86rem;">Tax ID</dt>
+            <dd style="margin:0; font-weight:600;">6084-5669</dd>
+          </div>
+          <div style="display:grid; grid-template-columns:180px 1fr; gap:14px;">
+            <dt style="color:var(--ink-soft); font-size:.86rem;">Registered Address</dt>
+            <dd style="margin:0; font-weight:600;">6F-1, No. 916, Zhongming S. Rd., South Dist., Taichung City, Taiwan</dd>
+          </div>
+          <div style="display:grid; grid-template-columns:180px 1fr; gap:14px;">
+            <dt style="color:var(--ink-soft); font-size:.86rem;">Official Domain</dt>
+            <dd style="margin:0; font-weight:600;">ssca.ngo</dd>
+          </div>
+        </dl>
+        <p style="color:var(--ink-soft); font-size:1.02rem; margin-top:20px;">
+          The domain <strong>ssca.ngo</strong> is the association's official website. "Anchor of Hope" is the name of the association's 2026 fundraising and outreach project.
+        </p>
+        <p style="color:var(--ink-soft); font-size:1.02rem;">
+          Contact: <a href="mailto:admin@ssca.ngo" style="color:var(--forest-700); font-weight:600;">admin@ssca.ngo</a>
+        </p>
       </div>
     </section>
 
@@ -353,8 +446,8 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <strong>Anchor of Hope</strong>
-        <p>中華絲路文化交流協會 (SSCA)</p>
+        <strong>Chinese Silk Road Cultural Exchange Association (SSCA)</strong>
+        <p>Anchor of Hope</p>
       </div>
       <div class="footer-meta">
         <p>All photographs of people used on this website have been confirmed for public use. Sensitive personal information and ministry details are still presented selectively for safety.</p>
@@ -407,6 +500,74 @@
         }
       });
     });
+
+    // Donation amount: show custom input when "Other amount" is selected
+    (function () {
+      const sel = document.getElementById('ecpay-amount');
+      const custom = document.getElementById('ecpay-amount-custom');
+      if (!sel || !custom) return;
+      sel.addEventListener('change', function () {
+        if (this.value === 'custom') {
+          custom.style.display = 'block';
+          custom.setAttribute('name', 'amount');
+          sel.removeAttribute('name');
+        } else {
+          custom.style.display = 'none';
+          sel.setAttribute('name', 'amount');
+          custom.removeAttribute('name');
+        }
+      });
+    })();
+
+    // Donate form: submit via background fetch (avoids GAS iframe navigation issue),
+    // then build and submit the ECPay redirect form from this page itself.
+    (function () {
+      const form = document.getElementById('ecpay-donate-form');
+      if (!form) return;
+      const errorEl = form.querySelector('.ecpay-error');
+      const submitBtn = form.querySelector('button[type="submit"]');
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        errorEl.style.display = 'none';
+
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = 'Processing…';
+        submitBtn.disabled = true;
+
+        try {
+          const body = new URLSearchParams(new FormData(form));
+          const res = await fetch(form.action, { method: 'POST', body: body });
+          const data = await res.json();
+
+          if (data.error) {
+            errorEl.textContent = data.error;
+            errorEl.style.display = 'block';
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+            return;
+          }
+
+          const ecpayForm = document.createElement('form');
+          ecpayForm.method = 'POST';
+          ecpayForm.action = data.actionUrl;
+          Object.keys(data.params).forEach(function (key) {
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = key;
+            input.value = data.params[key];
+            ecpayForm.appendChild(input);
+          });
+          document.body.appendChild(ecpayForm);
+          ecpayForm.submit();
+        } catch (err) {
+          errorEl.textContent = 'Something went wrong. Please try again shortly.';
+          errorEl.style.display = 'block';
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+        }
+      });
+    })();
   </script>
 </body>
 </html>
