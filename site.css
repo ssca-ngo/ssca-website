@@ -1,0 +1,117 @@
+/* 新版多頁架構樣式（搭配 style.css 的色彩變數、導覽列、按鈕與捐款表單） */
+body { padding-top: 74px; }
+.site-nav .nav-links a[aria-current="page"] { color: var(--gold-soft); }
+.brand small { max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.narrow { width: min(820px, calc(100% - 40px)); margin-inline: auto; }
+.alt { background: var(--sand-100); }
+.section-head { margin-bottom: 30px; }
+.section-head h2 { margin: 0; font-family: var(--serif); font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.3; }
+.section-head h2 small { font-family: var(--sans); font-size: .5em; color: var(--ink-soft); font-weight: 500; margin-left: .4em; }
+.prose p { color: var(--ink-soft); font-size: 1.04rem; margin: 0 0 1.1em; }
+.prose h3 { font-family: var(--serif); font-size: 1.35rem; margin: 1.8em 0 .4em; color: var(--forest-900); }
+.prose-p { color: var(--ink-soft); }
+.prose a, .info-list a { color: var(--forest-700); font-weight: 600; }
+
+/* 浮動捐贈按鈕：固定在畫面最右側，不隨卷軸移動 */
+.float-donate {
+  position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 90;
+  writing-mode: vertical-rl; letter-spacing: .3em;
+  padding: 22px 14px; border-radius: 14px 0 0 14px;
+  background: var(--gold); color: var(--forest-950); font-weight: 700; text-decoration: none;
+  box-shadow: -8px 10px 28px rgba(23,32,26,.25); transition: padding .2s ease, background .2s ease;
+}
+.float-donate:hover { padding-right: 20px; background: var(--gold-soft); }
+
+/* 首頁主視覺 */
+.home-hero { position: relative; min-height: min(78vh, 640px); display: grid; align-items: end; overflow: hidden; background: var(--forest-950); margin-top: -74px; padding-top: 74px; }
+.home-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.home-hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23,32,26,.35) 0%, rgba(23,32,26,.15) 40%, rgba(23,32,26,.78) 100%); }
+.home-hero-copy { position: relative; padding: 0 0 56px; color: var(--white); }
+.home-hero-copy .eyebrow { color: var(--gold-soft); }
+.home-hero-copy h1 { margin: 0; font-family: var(--serif); font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 1.15; }
+.home-hero-copy .lead { margin: 14px 0 0; max-width: 560px; font-size: 1.1rem; color: rgba(255,255,255,.88); }
+
+/* 內頁標題區 */
+.page-hero { padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 64px); background: var(--forest-900); color: var(--white); }
+.page-hero .eyebrow { color: var(--gold); }
+.page-hero h1 { margin: 0; font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3.2rem); line-height: 1.25; }
+.page-hero .lead { margin: 14px 0 0; max-width: 640px; color: rgba(255,255,255,.76); font-size: 1.06rem; }
+.crumbs { margin: 0 0 22px; font-size: .82rem; color: rgba(255,255,255,.6); }
+.crumbs a { color: rgba(255,255,255,.8); text-decoration: none; }
+.crumbs a:hover { color: #fff; text-decoration: underline; }
+.crumbs span { margin: 0 .2em; }
+
+/* 專案入口卡片 */
+.project-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.pcard { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow-sm); text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; }
+.pcard:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.pcard img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.pcard-body { padding: 26px 28px 30px; }
+.pcard-body h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 1.8rem; color: var(--forest-900); }
+.pcard-body p { color: var(--ink-soft); margin: 0; }
+.pcard-body .eyebrow { margin-bottom: 8px; }
+.more { display: inline-block; margin-top: 16px; color: var(--clay); font-weight: 700; }
+
+.placeholder { padding: 34px; border: 1.5px dashed var(--sand-200); border-radius: 18px; background: var(--white); color: var(--ink-soft); text-align: center; }
+
+.cta-band { padding: clamp(52px, 7vw, 84px) 0; background: var(--forest-900); color: var(--white); text-align: center; }
+.cta-band h2 { margin: 0 0 22px; font-family: var(--serif); font-size: clamp(1.5rem, 3.2vw, 2.2rem); }
+
+/* 專案頁 */
+.two-col { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
+.photo { margin: 0; position: sticky; top: 100px; }
+.photo img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.facts { margin: 28px 0 0; padding: 22px 24px; border-radius: 18px; background: var(--sand-100); display: grid; gap: 14px; }
+.facts div { display: grid; grid-template-columns: 90px 1fr; gap: 14px; }
+.facts dt { color: var(--ink-soft); font-size: .86rem; padding-top: 3px; }
+.facts dd { margin: 0; font-weight: 600; }
+.two-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.link-card { display: block; padding: 32px; border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow-sm); text-decoration: none; transition: transform .25s ease; }
+a.link-card:hover { transform: translateY(-4px); }
+.link-card h3 { margin: 0 0 10px; font-family: var(--serif); font-size: 1.55rem; color: var(--forest-900); }
+.link-card p:not(.eyebrow) { color: var(--ink-soft); margin: 0; }
+.report-list { list-style: none; margin: 16px 0 0; padding: 0; }
+.report-list li { padding: 10px 0; border-top: 1px solid var(--sand-200); color: var(--ink-soft); }
+.report-list li.soon { font-style: italic; }
+
+/* 故事頁 */
+.privacy-note { margin: 0 auto 56px; max-width: 760px; padding: 16px 20px; border-radius: 14px; background: rgba(169,95,71,.1); color: var(--clay-dark); font-size: .92rem; font-weight: 600; }
+.story { display: grid; grid-template-columns: 340px 1fr; gap: clamp(28px, 5vw, 60px); align-items: start; margin-bottom: clamp(56px, 8vw, 96px); }
+.story.flip { grid-template-columns: 1fr 340px; }
+.story.flip figure { order: 2; }
+.story figure { margin: 0; position: sticky; top: 100px; }
+.story figure img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.story h2 { margin: 0 0 8px; font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--forest-900); }
+.story-lead { font-size: 1.12rem; font-weight: 600; color: var(--forest-800); margin: 0 0 1em; }
+.story-text p { color: var(--ink-soft); margin: 0 0 1em; }
+.story-text h4 { margin: 1.6em 0 .4em; font-family: var(--serif); font-size: 1.1rem; color: var(--clay); }
+.story-text blockquote { margin: 0 0 1.2em; padding: 6px 0 6px 18px; border-left: 3px solid var(--gold); color: var(--forest-800); font-family: var(--serif); font-size: 1.08rem; }
+.back { margin-top: 24px; }
+.back a { color: var(--forest-700); font-weight: 700; text-decoration: none; }
+
+/* 捐贈頁 */
+.donate-wrap { margin-top: 24px; }
+.donate-wrap .donation-options { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.donation-note { padding: 16px 18px; border-radius: 14px; background: rgba(169,95,71,.1); color: var(--clay-dark); font-weight: 600; margin: 0; }
+
+/* 關於 / 聯繫 */
+.info-list { margin: 22px 0; display: grid; gap: 4px; }
+.info-list div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--sand-200); }
+.info-list dt { color: var(--ink-soft); font-size: .88rem; padding-top: 2px; }
+.info-list dd { margin: 0; font-weight: 600; }
+.cert { margin: 22px 0; }
+.cert img { width: min(360px, 100%); border-radius: 12px; box-shadow: var(--shadow-sm); border: 1px solid var(--sand-200); }
+.cert figcaption { margin-top: 8px; font-size: .82rem; color: var(--ink-soft); }
+
+@media (max-width: 860px) {
+  .project-cards, .two-cards, .two-col, .donate-wrap .donation-options { grid-template-columns: 1fr; }
+  .photo, .story figure { position: static; }
+  .story, .story.flip { grid-template-columns: 1fr; }
+  .story.flip figure { order: 0; }
+  .story figure { max-width: 380px; }
+  .info-list div { grid-template-columns: 1fr; gap: 2px; }
+  .brand small { display: none; }
+}
+@media (max-width: 720px) {
+  .float-donate { padding: 16px 10px; font-size: .88rem; letter-spacing: .2em; }
+}

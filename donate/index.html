@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#213024" />
+  <title>捐贈支援｜社團法人中華絲路文化交流協會</title>
+  <meta name="description" content="社團法人中華絲路文化交流協會「希望的錨」：陪伴以色列南部的青少年與單親媽媽，從受助者成為助人者。" />
+  <meta property="og:title" content="捐贈支援｜社團法人中華絲路文化交流協會" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=20261211" />
+  <link rel="stylesheet" href="/site.css?v=20261211" />
+</head>
+<body class="">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="brand" href="/" aria-label="回到首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="11" r="6" stroke="currentColor" stroke-width="2.6"/><path d="M32 17v35M18 27h28" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 39c0 9 8 15 18 15s18-6 18-15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span><strong>中華絲路文化交流協會</strong><small>Chinese Silk Road Cultural Exchange Association</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="/">首頁</a><a href="/projects/">公益項目</a><a href="/donate/" aria-current="page">捐贈支援</a><a href="/about/">關於我們</a><a href="/contact/">聯繫我們</a><a href="/subscribe/">訂閱</a></div>
+    </div>
+  </nav>
+  
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        
+        <p class="eyebrow">GIVE · PRAY · WALK TOGETHER</p>
+        <h1>捐贈支援</h1>
+        <p class="lead">每一次奉獻、代禱與長期夥伴關係，都讓陪伴可以持續。</p>
+      </div>
+    </header>
+    <section class="section">
+      <div class="container narrow">
+        <p class="donation-note">奉獻時可指定註明「希望的錨—青橄欖」或「希望的錨—亞拿」，讓奉獻更清楚對應項目需要。</p>
+        <div class="donate-wrap">
+          <div class="donation-options">
+            <div class="ecpay-card">
+              <h3>線上信用卡捐款</h3>
+              <p class="ecpay-sub">透過綠界金流線上刷卡，即時完成奉獻。</p>
+
+              <form
+                id="ecpay-donate-form"
+                action="https://script.google.com/macros/s/AKfycbzXzQNts27Rl4TPOylGTrpMyLsNsa7mcstyidnSA9S_g-VRZPPPv_tZfJAMLagwdMPa/exec"
+                method="post"
+              >
+                <div class="ecpay-row">
+                  <label for="ecpay-amount">捐款金額（新台幣）</label>
+                  <select id="ecpay-amount" name="amount" required>
+                    <option value="500">NT$ 500</option>
+                    <option value="1000">NT$ 1,000</option>
+                    <option value="3000">NT$ 3,000</option>
+                    <option value="custom">其他金額</option>
+                  </select>
+                  <input
+                    type="number"
+                    id="ecpay-amount-custom"
+                    name="amount-custom"
+                    min="1"
+                    placeholder="請輸入金額"
+                    style="display:none; margin-top:0.6rem;"
+                  />
+                </div>
+
+                <div class="ecpay-row">
+                  <label for="ecpay-name">姓名</label>
+                  <input type="text" id="ecpay-name" name="name" required />
+                </div>
+
+                <div class="ecpay-row">
+                  <label for="ecpay-designation">指定捐款用途（選填）</label>
+                  <select id="ecpay-designation" name="designation">
+                    <option value="">不指定（一般奉獻）</option>
+                    <option value="希望的錨—青橄欖">希望的錨—青橄欖</option>
+                    <option value="希望的錨—亞拿">希望的錨—亞拿</option>
+                  </select>
+                </div>
+
+                <div class="ecpay-row">
+                  <label for="ecpay-email">Email（用於收據通知）</label>
+                  <input type="email" id="ecpay-email" name="email" required />
+                </div>
+
+                <div class="ecpay-row receipt-toggle-row">
+                  <label class="receipt-checkbox-label" for="ecpay-need-receipt">
+                    <input type="checkbox" id="ecpay-need-receipt" name="needReceipt" value="Y" />
+                    <span>我需要捐款收據（供列舉扣除申報使用）</span>
+                  </label>
+                </div>
+
+                <div class="ecpay-row" id="ecpay-id-row" style="display:none;">
+                  <label for="ecpay-id-number">身分證字號（供開立收據核對使用）</label>
+                  <input
+                    type="text"
+                    id="ecpay-id-number"
+                    name="idNumber"
+                    maxlength="10"
+                    placeholder="例：A123456789"
+                    autocomplete="off"
+                  />
+                  <p class="ecpay-hint">此資料僅用於開立捐款收據，不作其他用途。收據將以 Email 通知後續寄送方式。</p>
+                </div>
+
+                <button type="submit" class="btn btn-primary">前往刷卡付款</button>
+                <p class="ecpay-error" style="display:none; color:#a95f47; font-size:.82rem; margin:10px 0 0;"></p>
+              </form>
+
+              <p class="ecpay-note">
+                點擊後將導向綠界安全付款頁面，本網站不會接觸或儲存您的信用卡資訊。
+              </p>
+            </div>
+
+            <div class="bank-card">
+            <h3>奉獻資訊</h3>
+            <dl>
+              <div><dt>機構</dt><dd>社團法人中華絲路文化交流協會</dd></div>
+              <div><dt>郵局代號</dt><dd>700（台中南和路郵局）</dd></div>
+              <div><dt>帳號</dt><dd><span id="bank-account">00214550253614</span><button class="copy-btn" data-copy="00214550253614">複製</button></dd></div>
+              <div><dt>統一編號</dt><dd>6084-5669</dd></div>
+              <div><dt>郵局電話</dt><dd>04-2261-6535</dd></div>
+            </dl>
+            <div class="contact-row">
+              <a href="mailto:admin@ssca.ngo">admin@ssca.ngo</a>
+              <a href="tel:+886935199611">專案聯絡：0935-199-611</a>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>社團法人中華絲路文化交流協會</strong>
+        <p>希望的錨 · Anchor of Hope</p>
+      </div>
+      <div class="footer-meta">
+        <p>為保護受助家庭與在地夥伴的安全，本網站的人名已改用代號，並對人物照片做隱私處理。</p>
+        <p>© <span id="year"></span> SSCA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite">已複製帳號</div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+    const toast = document.querySelector('.toast');
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 1800);
+        } catch {
+          window.prompt('請手動複製帳號：', btn.dataset.copy);
+        }
+      });
+    });
+// 線上捐款表單：選「其他金額」時顯示自訂輸入框
+    (function () {
+      const sel = document.getElementById('ecpay-amount');
+      const custom = document.getElementById('ecpay-amount-custom');
+      if (!sel || !custom) return;
+      sel.addEventListener('change', function () {
+        if (this.value === 'custom') {
+          custom.style.display = 'block';
+          custom.setAttribute('name', 'amount');
+          sel.removeAttribute('name');
+        } else {
+          custom.style.display = 'none';
+          sel.setAttribute('name', 'amount');
+          custom.removeAttribute('name');
+        }
+      });
+    })();
+
+    // 線上捐款表單：勾選「需要收據」時，顯示身分證字號欄位並設為必填
+    (function () {
+      const receiptCheckbox = document.getElementById('ecpay-need-receipt');
+      const idRow = document.getElementById('ecpay-id-row');
+      const idInput = document.getElementById('ecpay-id-number');
+      if (!receiptCheckbox || !idRow || !idInput) return;
+      receiptCheckbox.addEventListener('change', function () {
+        if (this.checked) {
+          idRow.style.display = 'block';
+          idInput.setAttribute('required', 'required');
+        } else {
+          idRow.style.display = 'none';
+          idInput.removeAttribute('required');
+          idInput.value = '';
+        }
+      });
+    })();
+
+    // 線上捐款表單：改用背景送出（fetch），避免在 GAS 的 iframe 內
+    // 嘗試整頁導向第三方付款頁而被拒絕連線。
+    // 送出後由「這個網站自己的頁面」組出表單、跳轉到綠界，
+    // 而不是由 GAS 回傳的頁面嘗試跳轉。
+    (function () {
+      const form = document.getElementById('ecpay-donate-form');
+      if (!form) return;
+      const errorEl = form.querySelector('.ecpay-error');
+      const submitBtn = form.querySelector('button[type="submit"]');
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        errorEl.style.display = 'none';
+
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = '處理中…';
+        submitBtn.disabled = true;
+
+        try {
+          const body = new URLSearchParams(new FormData(form));
+          const res = await fetch(form.action, { method: 'POST', body: body });
+          const data = await res.json();
+
+          if (data.error) {
+            errorEl.textContent = data.error;
+            errorEl.style.display = 'block';
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+            return;
+          }
+
+          // 在這個頁面（不是 GAS 的頁面）動態組出表單，導向綠界
+          const ecpayForm = document.createElement('form');
+          ecpayForm.method = 'POST';
+          ecpayForm.action = data.actionUrl;
+          Object.keys(data.params).forEach(function (key) {
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = key;
+            input.value = data.params[key];
+            ecpayForm.appendChild(input);
+          });
+          document.body.appendChild(ecpayForm);
+          ecpayForm.submit();
+        } catch (err) {
+          errorEl.textContent = '連線發生問題，請稍後再試一次。';
+          errorEl.style.display = 'block';
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+        }
+      });
+    })();
+
+  </script>
+</body>
+</html>

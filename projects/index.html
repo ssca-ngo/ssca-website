@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#213024" />
+  <title>公益項目｜社團法人中華絲路文化交流協會</title>
+  <meta name="description" content="社團法人中華絲路文化交流協會「希望的錨」：陪伴以色列南部的青少年與單親媽媽，從受助者成為助人者。" />
+  <meta property="og:title" content="公益項目｜社團法人中華絲路文化交流協會" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=20261211" />
+  <link rel="stylesheet" href="/site.css?v=20261211" />
+</head>
+<body class="">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="brand" href="/" aria-label="回到首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="11" r="6" stroke="currentColor" stroke-width="2.6"/><path d="M32 17v35M18 27h28" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 39c0 9 8 15 18 15s18-6 18-15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span><strong>中華絲路文化交流協會</strong><small>Chinese Silk Road Cultural Exchange Association</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="/">首頁</a><a href="/projects/" aria-current="page">公益項目</a><a href="/donate/">捐贈支援</a><a href="/about/">關於我們</a><a href="/contact/">聯繫我們</a><a href="/subscribe/">訂閱</a></div>
+    </div>
+  </nav>
+  <a class="float-donate" href="/donate/" aria-label="我要捐贈">我要捐贈</a>
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        
+        <p class="eyebrow">PROJECTS</p>
+        <h1>希望的錨</h1>
+        <p class="lead">項目背景介紹：陪伴以色列南部的新移民青少年與單親媽媽。</p>
+      </div>
+    </header>
+    <section class="section">
+      <div class="container narrow prose">
+        <p>以色列南部因地理位置偏遠、安全問題（臨近加薩地區）和語言障礙（主要是希伯來語和俄語），鮮有華人參與到當地事工。</p>
+        <p>別是巴是以色列阿利亞回歸移民的重要聚居地，匯聚了來自包括東歐各國、衣索比亞以及蘇丹難民等多元群體。作為以色列南部的行政中心，別是巴周邊還分佈著多個阿拉伯貝都因人村莊，形成了複雜而獨特的社區生態。</p>
+        <p>我們與本地彌賽亞信徒教會及機構合作，通過慈惠事工幫助猶太人社區，希望使他們從受助者成為助人者，從而願意幫助阿拉伯人群體，促成猶太人和阿拉伯人和睦同居，成為一個新人。</p>
+      </div>
+    </section>
+    <section class="section alt">
+      <div class="container">
+        <div class="project-cards">
+          <a class="pcard" href="/olive/">
+            <img src="/img/olive-card.webp" alt="青橄欖項目的青少年聚會" loading="lazy" />
+            <div class="pcard-body">
+              <p class="eyebrow">希望的錨</p>
+              <h3>青橄欖</h3>
+              <p>訓練猶太青少年領袖，引導他們未來服務阿拉伯社區。</p>
+              <span class="more">認識項目 →</span>
+            </div>
+          </a>
+          <a class="pcard" href="/anna/">
+            <img src="/img/anna-card.webp" alt="亞拿項目的母親聚會" loading="lazy" />
+            <div class="pcard-body">
+              <p class="eyebrow">希望的錨</p>
+              <h3>亞拿</h3>
+              <p>單親媽媽陪伴、支持、賦能，從受助者成為助人者。</p>
+              <span class="more">認識項目 →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>社團法人中華絲路文化交流協會</strong>
+        <p>希望的錨 · Anchor of Hope</p>
+      </div>
+      <div class="footer-meta">
+        <p>為保護受助家庭與在地夥伴的安全，本網站的人名已改用代號，並對人物照片做隱私處理。</p>
+        <p>© <span id="year"></span> SSCA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite">已複製帳號</div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+    const toast = document.querySelector('.toast');
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 1800);
+        } catch {
+          window.prompt('請手動複製帳號：', btn.dataset.copy);
+        }
+      });
+    });
+
+  </script>
+</body>
+</html>
