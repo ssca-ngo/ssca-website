@@ -115,3 +115,37 @@ a.link-card:hover { transform: translateY(-4px); }
 @media (max-width: 720px) {
   .float-donate { padding: 16px 10px; font-size: .88rem; letter-spacing: .2em; }
 }
+
+/* 報告頁 */
+.report-list li a { display: flex; justify-content: space-between; text-decoration: none; color: var(--forest-900); font-weight: 600; }
+.report-list li a span { color: var(--clay); }
+.report-list.big { max-width: 100%; }
+.report-list.big li { padding: 16px 0; font-size: 1.05rem; }
+.link-card.rep { margin-bottom: 18px; }
+.rep-grid { display: grid; gap: 4px; }
+.meta { margin: 0 0 24px; padding: 20px 24px; border-radius: 18px; background: var(--sand-100); display: grid; gap: 10px; }
+.meta div { display: grid; grid-template-columns: 110px 1fr; gap: 14px; }
+.meta dt { color: var(--ink-soft); font-size: .86rem; padding-top: 2px; }
+.meta dd { margin: 0; font-weight: 600; }
+.report .privacy-note { margin: 0 0 36px; max-width: none; }
+.rsec { margin-bottom: 44px; }
+.rsec h2 { margin: 0 0 14px; font-family: var(--serif); font-size: 1.5rem; color: var(--forest-900); padding-bottom: 10px; border-bottom: 2px solid var(--gold-soft); }
+.rsec h3 { margin: 26px 0 10px; font-size: 1.12rem; color: var(--clay-dark); }
+.rsec p, .rsec li { color: var(--ink-soft); }
+.rsec p { margin: 0 0 1em; }
+.rsec ul { margin: 0 0 1em; padding-left: 1.3em; }
+.rsec li { margin-bottom: .5em; }
+.rsec blockquote { margin: 0 0 1.2em; padding: 8px 0 8px 18px; border-left: 3px solid var(--gold); font-family: var(--serif); color: var(--forest-800); }
+.rsec blockquote cite { display: block; margin-top: 6px; font-family: var(--sans); font-size: .86rem; font-style: normal; color: var(--ink-soft); }
+.rsec a { color: var(--forest-700); font-weight: 600; }
+.tbl { overflow-x: auto; margin: 0 0 1.2em; }
+.tbl table { width: 100%; border-collapse: collapse; font-size: .96rem; }
+.tbl th, .tbl td { padding: 11px 14px; border: 1px solid var(--sand-200); text-align: left; vertical-align: top; }
+.tbl th { background: var(--sand-100); color: var(--forest-900); white-space: nowrap; }
+.tbl td { color: var(--ink-soft); }
+.rfig { margin: 18px 0; }
+.rfig img { width: 100%; max-width: 560px; border-radius: 16px; box-shadow: var(--shadow-sm); }
+.rfig figcaption { margin-top: 6px; font-size: .82rem; color: var(--ink-soft); }
+.rcta { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 36px; }
+.textlink { color: var(--forest-700); font-weight: 700; text-decoration: none; }
+@media (max-width: 860px) { .meta div { grid-template-columns: 1fr; gap: 2px; } }
