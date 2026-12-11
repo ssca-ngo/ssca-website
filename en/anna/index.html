@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#213024" />
+  <title>Anchor of Hope — Anna | Chinese Silk Road Cultural Exchange Association</title>
+  <meta name="description" content="Chinese Silk Road Cultural Exchange Association — Anchor of Hope: walking with youth and single mothers in southern Israel, from being helped to helping others." />
+  <meta property="og:title" content="Anchor of Hope — Anna | Chinese Silk Road Cultural Exchange Association" />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" hreflang="zh-Hant" href="/anna/" />
+  <link rel="alternate" hreflang="en" href="/en/anna/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=20261211" />
+  <link rel="stylesheet" href="/site.css?v=20261211" />
+</head>
+<body class="en-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/en/" aria-label="Back to home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="11" r="6" stroke="currentColor" stroke-width="2.6"/><path d="M32 17v35M18 27h28" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 39c0 9 8 15 18 15s18-6 18-15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+        <span><strong>SSCA</strong><small>Chinese Silk Road Cultural Exchange Association</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="/en/">Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/donate/">Donate</a><a href="/en/about/">About Us</a><a href="/en/contact/">Contact</a><a href="/en/subscribe/">Subscribe</a><a class="lang" href="/anna/" hreflang="zh-Hant" lang="zh-Hant">中文</a></div>
+    </div>
+  </nav>
+  <a class="float-donate" href="/en/donate/" aria-label="Donate">Donate</a>
+  <main id="main">
+    <header class="page-hero"><div class="container">
+        <p class="crumbs"><a href="/en/">Home</a> <span>›</span> <a href="/en/projects/">Projects</a> <span>›</span> <span aria-current="page">Anna</span></p>
+        <p class="eyebrow">Anchor of Hope · ANNA</p>
+        <h1>Anchor of Hope — Anna</h1>
+        
+      </div></header>
+    <section class="section"><div class="container two-col">
+      <div class="prose"><p>Beersheba, in southern Israel, is a major gathering place for Aliyah immigrants, bringing together people from across Eastern Europe, Ethiopia and Sudanese refugees. As the administrative center of the south, it is surrounded by many Arab Bedouin villages, creating a complex and distinctive community.</p>
+          <p>Here, many single-parent families live in hardship, and many single mothers face serious challenges to survival: some, with limited education, cannot find work that covers the family's expenses; some new immigrants cannot speak the language and feel isolated in an unfamiliar land; others must care for young or disabled children and cannot work, carrying the whole weight of the household alone.</p>
+          <p>These women quietly hold on through hardship, yet often lack enough social support and resources. What they need is more than income — it is to be seen, understood and held.</p>
+        <dl class="facts"><div><dt>Who we serve</dt><dd>Aliyah single mothers</dd></div><div><dt>Goal</dt><dd>Through financial help, companionship and empowerment, to guide them from being helped to becoming volunteers who help others.</dd></div></dl>
+      </div>
+      <figure class="photo"><img src="/img/anna-card.webp" alt="Mothers talking together at an Anna gathering" /></figure>
+    </div></section>
+    <section class="section alt" id="story"><div class="container"><div class="two-cards">
+      <a class="link-card" href="/en/anna/story/"><p class="eyebrow">STORIES</p><h3>Anna · Stories</h3><p>Real stories of six families — from hardship to being held.</p><span class="more">Read the stories →</span></a>
+      <div class="link-card static" id="reports"><p class="eyebrow">REPORTS</p><h3>Anna · Reports</h3><p>Newest first. Open a report to read it in full.</p><ul class="report-list"><li><a href="/en/anna/reports/2026-10/">October 2026 · Monthly Report<span>→</span></a></li><li><a href="/en/anna/reports/2026-08/">July–August 2026 · Project Report<span>→</span></a></li><li><a href="/en/anna/reports/2026-06/">January–June 2026 · Mid-Year Report<span>→</span></a></li><li><a href="/en/anna/reports/2025/">2025 · Annual Report<span>→</span></a></li></ul></div>
+    </div></div></section>
+    <section class="cta-band"><div class="container"><h2>Support the Anna project</h2><a class="btn btn-primary" href="/en/donate/">Donate</a></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Chinese Silk Road Cultural Exchange Association</strong><p>Anchor of Hope</p></div>
+      <div class="footer-meta">
+        <p>To protect the families and local partners we serve, names on this site are replaced with initials and photographs of people are privacy-protected.</p>
+        <p>© <span id="year"></span> SSCA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite">Account number copied</div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+    const toast = document.querySelector('.toast');
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(btn.dataset.copy); toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1800); }
+        catch { window.prompt('Please copy the account number manually:', btn.dataset.copy); }
+      });
+    });
+
+  </script>
+</body>
+</html>

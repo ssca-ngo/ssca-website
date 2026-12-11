@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#213024" />
+  <title>Projects | Chinese Silk Road Cultural Exchange Association</title>
+  <meta name="description" content="Chinese Silk Road Cultural Exchange Association — Anchor of Hope: walking with youth and single mothers in southern Israel, from being helped to helping others." />
+  <meta property="og:title" content="Projects | Chinese Silk Road Cultural Exchange Association" />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" hreflang="zh-Hant" href="/projects/" />
+  <link rel="alternate" hreflang="en" href="/en/projects/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=20261211" />
+  <link rel="stylesheet" href="/site.css?v=20261211" />
+</head>
+<body class="en-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/en/" aria-label="Back to home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="11" r="6" stroke="currentColor" stroke-width="2.6"/><path d="M32 17v35M18 27h28" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 39c0 9 8 15 18 15s18-6 18-15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+        <span><strong>SSCA</strong><small>Chinese Silk Road Cultural Exchange Association</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="/en/">Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/donate/">Donate</a><a href="/en/about/">About Us</a><a href="/en/contact/">Contact</a><a href="/en/subscribe/">Subscribe</a><a class="lang" href="/projects/" hreflang="zh-Hant" lang="zh-Hant">中文</a></div>
+    </div>
+  </nav>
+  <a class="float-donate" href="/en/donate/" aria-label="Donate">Donate</a>
+  <main id="main">
+    <header class="page-hero"><div class="container">
+        
+        <p class="eyebrow">PROJECTS</p>
+        <h1>Anchor of Hope</h1>
+        <p class="lead">Project background: walking with newly arrived teenagers and single mothers in southern Israel.</p>
+      </div></header>
+    <section class="section"><div class="container narrow prose"><p>Southern Israel is remote, close to the Gaza border, and divided by language barriers (mainly Hebrew and Russian), so very few Chinese believers have been able to serve there.</p>
+        <p>Beersheba is a major gathering place for Aliyah immigrants returning to Israel, bringing together people from across Eastern Europe, Ethiopia and Sudanese refugees. As the administrative center of southern Israel, it is also surrounded by many Arab Bedouin villages, creating a complex and distinctive community.</p>
+        <p>We partner with local Messianic congregations and organizations to serve the Jewish community through compassion ministry, hoping that those who were once helped will become helpers — willing in turn to serve the Arab community, so that Jews and Arabs may live in peace as one new humanity.</p></div></section>
+    <section class="section alt"><div class="container"><div class="project-cards">
+          <a class="pcard" href="/en/olive/"><img src="/img/olive-card.webp" alt="Green Olive youth gathering" loading="lazy" />
+            <div class="pcard-body"><p class="eyebrow">Anchor of Hope</p><h3>Green Olive</h3><p>Training Jewish teenage leaders who will one day serve the Arab community.</p><span class="more">Learn more →</span></div></a>
+          <a class="pcard" href="/en/anna/"><img src="/img/anna-card.webp" alt="Anna mothers' gathering" loading="lazy" />
+            <div class="pcard-body"><p class="eyebrow">Anchor of Hope</p><h3>Anna</h3><p>Walking with single mothers — support, companionship and empowerment — from being helped to helping others.</p><span class="more">Learn more →</span></div></a>
+        </div></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Chinese Silk Road Cultural Exchange Association</strong><p>Anchor of Hope</p></div>
+      <div class="footer-meta">
+        <p>To protect the families and local partners we serve, names on this site are replaced with initials and photographs of people are privacy-protected.</p>
+        <p>© <span id="year"></span> SSCA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite">Account number copied</div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+    const toast = document.querySelector('.toast');
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(btn.dataset.copy); toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1800); }
+        catch { window.prompt('Please copy the account number manually:', btn.dataset.copy); }
+      });
+    });
+
+  </script>
+</body>
+</html>

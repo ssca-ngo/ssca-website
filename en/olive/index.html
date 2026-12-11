@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#213024" />
+  <title>Anchor of Hope — Green Olive | Chinese Silk Road Cultural Exchange Association</title>
+  <meta name="description" content="Chinese Silk Road Cultural Exchange Association — Anchor of Hope: walking with youth and single mothers in southern Israel, from being helped to helping others." />
+  <meta property="og:title" content="Anchor of Hope — Green Olive | Chinese Silk Road Cultural Exchange Association" />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" hreflang="zh-Hant" href="/olive/" />
+  <link rel="alternate" hreflang="en" href="/en/olive/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=20261211" />
+  <link rel="stylesheet" href="/site.css?v=20261211" />
+</head>
+<body class="en-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/en/" aria-label="Back to home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="11" r="6" stroke="currentColor" stroke-width="2.6"/><path d="M32 17v35M18 27h28" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 39c0 9 8 15 18 15s18-6 18-15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+        <span><strong>SSCA</strong><small>Chinese Silk Road Cultural Exchange Association</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="/en/">Home</a><a href="/en/projects/" aria-current="page">Projects</a><a href="/en/donate/">Donate</a><a href="/en/about/">About Us</a><a href="/en/contact/">Contact</a><a href="/en/subscribe/">Subscribe</a><a class="lang" href="/olive/" hreflang="zh-Hant" lang="zh-Hant">中文</a></div>
+    </div>
+  </nav>
+  <a class="float-donate" href="/en/donate/" aria-label="Donate">Donate</a>
+  <main id="main">
+    <header class="page-hero"><div class="container">
+        <p class="crumbs"><a href="/en/">Home</a> <span>›</span> <a href="/en/projects/">Projects</a> <span>›</span> <span aria-current="page">Green Olive</span></p>
+        <p class="eyebrow">Anchor of Hope · GREEN OLIVE</p>
+        <h1>Anchor of Hope — Green Olive</h1>
+        
+      </div></header>
+    <section class="section"><div class="container two-col">
+      <div class="prose"><p>In the Beersheba area of southern Israel, a steady stream of Aliyah immigrants (including Messianic believers) keeps arriving. Many are single-parent or refugee families living in difficult circumstances, and in many households there are at least two children who are in their teens.</p>
+          <p>Because of the language barrier and the change of environment, these children struggle to fit into a new school and to make friends. Some feel lonely and excluded, and some are even bullied. Their parents, meanwhile, must adapt quickly and find stable work to support the family, so the emotional needs of the children are often overlooked and they receive little timely companionship or guidance.</p>
+          <p>In Israel, students serve in the army after high school. Whether in the military or facing war and conflict, teenagers' values and view of life are deeply shaken. They are at a critical stage of growth and need steady support, care and guidance.</p>
+        <dl class="facts"><div><dt>Who we serve</dt><dd>Aliyah teenagers (Messianic believers)</dd></div><div><dt>Goal</dt><dd>Through weekly small-group learning and sharing, a monthly youth-leaders gathering and two camps each year, to shape teenagers into the next generation of leaders who serve the Arab community and become helpers.</dd></div></dl>
+      </div>
+      <figure class="photo"><img src="/img/olive-card.webp" alt="Green Olive teenagers gathering at home" /></figure>
+    </div></section>
+    <section class="section alt" id="story"><div class="container"><div class="two-cards">
+      <a class="link-card" href="/en/olive/story/"><p class="eyebrow">STORIES</p><h3>Green Olive · Stories</h3><p>Stories of teenagers growing and serving — from being accepted to becoming leaders.</p><span class="more">Read the stories →</span></a>
+      <div class="link-card static" id="reports"><p class="eyebrow">REPORTS</p><h3>Green Olive · Reports</h3><p>Reports will be posted here month by month.</p><ul class="report-list"><li class="soon">Coming soon</li></ul></div>
+    </div></div></section>
+    <section class="cta-band"><div class="container"><h2>Support the Green Olive project</h2><a class="btn btn-primary" href="/en/donate/">Donate</a></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Chinese Silk Road Cultural Exchange Association</strong><p>Anchor of Hope</p></div>
+      <div class="footer-meta">
+        <p>To protect the families and local partners we serve, names on this site are replaced with initials and photographs of people are privacy-protected.</p>
+        <p>© <span id="year"></span> SSCA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite">Account number copied</div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+    const toast = document.querySelector('.toast');
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(btn.dataset.copy); toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1800); }
+        catch { window.prompt('Please copy the account number manually:', btn.dataset.copy); }
+      });
+    });
+
+  </script>
+</body>
+</html>
