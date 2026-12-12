@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#213024" />
+  <title>青橄欖　項目報告｜社團法人中華絲路文化交流協會</title>
+  <meta name="description" content="社團法人中華絲路文化交流協會「希望的錨」：陪伴以色列南部的青少年與單親媽媽，從受助者成為助人者。" />
+  <meta property="og:title" content="青橄欖　項目報告｜社團法人中華絲路文化交流協會" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" hreflang="en" href="/en/olive/reports/" />
+  <link rel="alternate" hreflang="zh-Hant" href="/olive/reports/" />
+  <link rel="stylesheet" href="/style.css?v=20261211" />
+  <link rel="stylesheet" href="/site.css?v=20261211" />
+</head>
+<body class="">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <nav class="site-nav" aria-label="主要導覽">
+    <div class="nav-inner">
+      <a class="brand" href="/" aria-label="回到首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="11" r="6" stroke="currentColor" stroke-width="2.6"/><path d="M32 17v35M18 27h28" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M14 39c0 9 8 15 18 15s18-6 18-15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span><strong>中華絲路文化交流協會</strong><small>Chinese Silk Road Cultural Exchange Association</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="開啟導覽選單"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="/">首頁</a><a href="/projects/" aria-current="page">公益項目</a><a href="/donate/">捐贈支援</a><a href="/about/">關於我們</a><a href="/contact/">聯繫我們</a><a href="/subscribe/">訂閱</a><a class="lang" href="/en/olive/reports/" hreflang="en" lang="en">EN</a></div>
+    </div>
+  </nav>
+  <a class="float-donate" href="/donate/" aria-label="我要捐贈">我要捐贈</a>
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <p class="crumbs"><a href="/">首頁</a> <span>›</span> <a href="/projects/">公益項目</a> <span>›</span> <a href="/olive/">青橄欖</a> <span>›</span> <span aria-current="page">項目報告</span></p>
+        <p class="eyebrow">GREEN OLIVE · REPORTS</p>
+        <h1>青橄欖　項目報告</h1>
+        <p class="lead">依時間由新到舊。</p>
+      </div>
+    </header>
+    <section class="section"><div class="container narrow"><div class="rep-grid"><a class="link-card rep" href="/olive/reports/2026-08/"><h3>2026年7–8月　項目報告</h3><p>暑期營、志願者培訓、青少年門徒訓練，以及財務狀況。</p><span class="more">閱讀報告 →</span></a><a class="link-card rep" href="/olive/reports/2026-05/"><h3>2026年5月　月報</h3><p>戰爭後的重建與陪伴、新的外展、一日營與挑戰。</p><span class="more">閱讀報告 →</span></a><a class="link-card rep" href="/olive/reports/2026-04/"><h3>2026年4月　月報</h3><p>16 項活動、新參與者增長，以及青年成長故事。</p><span class="more">閱讀報告 →</span></a><a class="link-card rep" href="/olive/reports/2025/"><h3>2025年　年度執行報告</h3><p>2025 全年：每週團契、青年領袖訓練、夏令營，以及預算執行。</p><span class="more">閱讀報告 →</span></a></div>
+    <p class="back"><a href="/olive/">← 回到青橄欖項目</a></p></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>社團法人中華絲路文化交流協會</strong>
+        <p>希望的錨 · Anchor of Hope</p>
+      </div>
+      <div class="footer-meta">
+        <p>為保護受助家庭與在地夥伴的安全，本網站的人名已改用代號，並對人物照片做隱私處理。</p>
+        <p>© <span id="year"></span> SSCA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite">已複製帳號</div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const open = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+    const toast = document.querySelector('.toast');
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 1800);
+        } catch {
+          window.prompt('請手動複製帳號：', btn.dataset.copy);
+        }
+      });
+    });
+
+  </script>
+</body>
+</html>
